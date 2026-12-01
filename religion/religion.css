@@ -1,0 +1,142 @@
+/* =========================
+   GENERAL PAGE
+   ========================= */
+
+body {
+    margin: 0;
+    font-family: "Trebuchet MS", sans-serif;
+    color: #07474d;
+
+    /* Wave Background */
+    background-image: url("waves.jpg");
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: cover;
+    background-attachment: fixed;
+
+    background-color: #eef4f8;
+}
+
+/* =========================
+   HEADER
+   ========================= */
+
+header {
+    background-color: rgba(255, 255, 255, 0.95);
+    text-align: center;
+    padding: 25px;
+    border-bottom: 3px solid #1a4e7a;
+}
+
+header h1 {
+    color: #1a4e7a;
+    margin: 0;
+    font-size: 2.2em;
+}
+
+/* =========================
+   NAVIGATION
+   ========================= */
+
+nav {
+    background-color: #143d5c;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #e8eef0;
+    color: #143d5c;
+}
+
+/* =========================
+   HEADINGS
+   ========================= */
+
+h2 {
+    text-align: center;
+    color: #1a4e7a;
+    margin-top: 35px;
+}
+
+/* =========================
+   CONTENT BOXES
+   ========================= */
+
+p,
+blockquote,
+ul {
+    max-width: 900px;
+    margin: 20px auto;
+
+    background-color: rgba(255, 255, 255, 0.93);
+
+    padding: 20px;
+    border-radius: 12px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* =========================
+   SCRIPTURE QUOTES
+   ========================= */
+
+blockquote {
+    border-left: 6px solid #6a74a3;
+    font-style: italic;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   RESOURCE LIST
+   ========================= */
+
+ul {
+    border: 1px solid #d0d0d0;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* =========================
+   LINKS
+   ========================= */
+
+a {
+    color: #0e4e83;
+}
+
+a:hover {
+    color: #6a74a3;
+}
+
+/* =========================
+   IMAGES
+   ========================= */
+
+.image-container {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.image-container img {
+    width: 70%;
+    max-width: 700px;
+    height: auto;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0
