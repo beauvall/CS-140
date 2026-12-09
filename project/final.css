@@ -1,20 +1,17 @@
-main {
-    max-width: 1000px;
-    margin: 40px auto;
-    padding: 35px;
-    background: rgba(255,255,255,0.85);
-    border-radius: 15px;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-}
+/* =========================
+   RESET
+========================= */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-
+/* =========================
+   BODY
+========================= */
 body {
-    font-family: "", arial, serif;
+    font-family: "Trebuchet MS", Arial, sans-serif;
     color: #010e0f;
 
     background-image: url("background.jpg");
@@ -26,7 +23,9 @@ body {
     min-height: 100vh;
 }
 
-
+/* =========================
+   HEADER
+========================= */
 header {
     background-color: rgba(182, 69, 65, 0.9);
     color: rgb(15, 1, 1);
@@ -43,7 +42,9 @@ header p {
     font-size: 1.2rem;
 }
 
-
+/* =========================
+   NAVIGATION
+========================= */
 nav {
     background-color: rgba(183, 149, 116, 0.9);
 }
@@ -53,10 +54,6 @@ nav ul {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-}
-
-nav ul li {
-    margin: 0;
 }
 
 nav ul li a {
@@ -71,17 +68,16 @@ nav ul li a:hover {
     background-color: #cec1ad;
 }
 
-
+/* =========================
+   MAIN CONTENT
+========================= */
 main {
     max-width: 1000px;
     margin: 40px auto;
     padding: 35px;
-
-    background: 
-
+    background: rgba(255, 255, 255, 0.85);
     border-radius: 15px;
-
-    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
 }
 
 main h2 {
@@ -96,18 +92,71 @@ main p {
     font-size: 1.05rem;
 }
 
+/* =========================
+   HEADINGS
+========================= */
+h1,
+h2,
+h3 {
+    color: #7d2b0b;
+}
 
+h2 {
+    margin-top: 20px;
+    text-align: center;
+}
+
+h3 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+/* =========================
+   IMAGES
+========================= */
 img {
     display: block;
     width: 100%;
     max-width: 750px;
     margin: 25px auto;
     border-radius: 12px;
-
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }
 
+/* =========================
+   VIDEOS FROM COMPUTER
+========================= */
+video {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
 
+/* =========================
+   EMBEDDED YOUTUBE VIDEOS
+========================= */
+.video-container {
+    width: 100%;
+    max-width: 800px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.video-container iframe {
+    width: 100%;
+    min-height: 450px;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================
+   RECIPE SECTIONS
+========================= */
 .recipe {
     margin-top: 30px;
 }
@@ -129,64 +178,10 @@ img {
     line-height: 1.7;
 }
 
-
-.references {
-    margin-top: 40px;
-}
-
-.references h3 {
-    color: #7d2b0b;
-    margin-bottom: 15px;
-}
-
-.references ul {
-    padding-left: 25px;
-}
-
-.references li {
-    margin-bottom: 10px;
-}
-
-.references a {
-    color: #7d2b0b;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.references a:hover {
-    text-decoration: underline;
-}
-
-
-footer {
-    background-color: rgba(183, 149, 116, 0.9);
-    color: rgb(14, 2, 2);
-    text-align: center;
-    padding: 25px;
-    margin-top: 30px;
-}
-
-
-@media (max-width: 768px) {
-
-    header h1 {
-        font-size: 2rem;
-    }
-
-    nav ul {
-        flex-direction: column;
-    }
-
-    nav ul li a {
-        text-align: center;
-        border-top: 1px solid rgba(255,255,255,0.2);
-    }
-
-    main {
-        width: 95%;
-        padding: 20px;
-    }
-    table {
+/* =========================
+   TABLES
+========================= */
+table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 20px;
@@ -208,23 +203,24 @@ tr:nth-child(even) {
     background-color: #ecd2c0;
 }
 
-table, th, td {
+table,
+th,
+td {
     border: 1px solid #ddd;
 }
+
+/* =========================
+   CONTACT FORM
+========================= */
 form {
     max-width: 600px;
     margin: 30px auto;
     padding: 25px;
-    background: rgba(255,255,255,0.95);
+    background: rgba(255, 255, 255, 0.95);
     border-radius: 15px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
-@media (max-width: 768px) {
-    form {
-        width: 90%;
-        padding: 15px;
-    }
-}
+
 form label {
     display: block;
     margin-top: 15px;
@@ -252,31 +248,85 @@ input[type="submit"] {
     border: none;
     cursor: pointer;
     font-size: 16px;
+    padding: 12px;
+    border-radius: 8px;
 }
 
 input[type="submit"]:hover {
     background-color: #d4ddde;
-}/* Snack Page Video */
-.video-container {
-    width: 100%;
-    max-width: 800px;
-    margin: 30px auto;
+    color: black;
+}
+
+/* =========================
+   REFERENCES
+========================= */
+.references {
+    margin-top: 40px;
+}
+
+.references h3 {
+    color: #7d2b0b;
+    margin-bottom: 15px;
+}
+
+.references ul {
+    padding-left: 25px;
+}
+
+.references li {
+    margin-bottom: 10px;
+}
+
+.references a {
+    color: #7d2b0b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.references a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    background-color: rgba(183, 149, 116, 0.9);
+    color: rgb(14, 2, 2);
     text-align: center;
+    padding: 25px;
+    margin-top: 30px;
 }
 
-.video-container iframe {
-    width: 100%;
-    height: 450px;
-    border: none;
-    border-radius: 15px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
-}
-
-/* Mobile */
+/* =========================
+   MOBILE
+========================= */
 @media (max-width: 768px) {
-    .video-container iframe {
-        height: 250px;
-    }
-}
 
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav ul li a {
+        text-align: center;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    main {
+        width: 95%;
+        padding: 20px;
+    }
+
+    form {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .video-container iframe {
+        min-height: 250px;
+    }
 }
