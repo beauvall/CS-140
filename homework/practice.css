@@ -23,3 +23,8 @@ main div {
 #footer-text {
     color: rgb(133, 133, 164);
 }
+
+.class {
+    text-align: left;
+    margin: 20px 0;
+}

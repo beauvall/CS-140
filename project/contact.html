@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="final.css">
+</head>
+<header>
+    <h1>Contact </h1>
+</header>
+
+<nav>
+        <ul>
+            <li><a href="final.html">Home</a></li>
+            <li><a href="stove.html">Stove Recipes</a></li>
+            <li><a href="airfryer.html">Air Fryer Recipes</a></li>
+            <li><a href="microwave.html">Microwave Recipes</a></li>
+            <li><a href="snacks.html">Snacks</a></li>
+            <li><a href="indonesian.html">Indonesian Food</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+<body>
+
+<h2>Share Your Favorite Food!</h2>
+
+<form action="process.php" method="post">
+
+    <label for="fullname"> Name:</label>
+    <input type="text" id="fullname" name="fullname" required>
+
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="gender">Gender:</label>
+    <select id="gender" name="gender" required>
+        <option value="">Select Gender</option>
+        <option value="Female">Female</option>
+        <option value="Male">Male</option>
+        
+
+    <label for="major">Major:</label>
+    <input type="text" id="major" name="major" required>
+
+    <label for="country">Country You Are From:</label>
+    <input type="text" id="country" name="country" required>
+
+    <label for="food">Feedback for this website and Favorite Food From Your Country That We Should Try!</label>
+    <textarea id="food" name="food" rows="4" required></textarea>
+
+    <input type="submit" value="Submit">
+
+</form>
+  <footer>
+    <p>&copy; Beauty Vallemorin 2026</p>
+</footer>    
+</body>
+</html>

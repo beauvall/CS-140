@@ -1,0 +1,282 @@
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 35px;
+    background: rgba(255,255,255,0.85);
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "", arial, serif;
+    color: #010e0f;
+
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    min-height: 100vh;
+}
+
+
+header {
+    background-color: rgba(182, 69, 65, 0.9);
+    color: rgb(15, 1, 1);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+
+nav {
+    background-color: rgba(183, 149, 116, 0.9);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav ul li {
+    margin: 0;
+}
+
+nav ul li a {
+    display: block;
+    padding: 15px 20px;
+    color: rgb(15, 1, 1);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #cec1ad;
+}
+
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 35px;
+
+    background: 
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+main h2 {
+    text-align: center;
+    color: #7d2b0b;
+    margin-bottom: 20px;
+}
+
+main p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+}
+
+
+img {
+    display: block;
+    width: 100%;
+    max-width: 750px;
+    margin: 25px auto;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+.recipe {
+    margin-top: 30px;
+}
+
+.recipe h2,
+.recipe h3 {
+    color: #7d2b0b;
+    margin-bottom: 15px;
+}
+
+.recipe ul,
+.recipe ol {
+    padding-left: 30px;
+    margin-bottom: 25px;
+}
+
+.recipe li {
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+
+.references {
+    margin-top: 40px;
+}
+
+.references h3 {
+    color: #7d2b0b;
+    margin-bottom: 15px;
+}
+
+.references ul {
+    padding-left: 25px;
+}
+
+.references li {
+    margin-bottom: 10px;
+}
+
+.references a {
+    color: #7d2b0b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.references a:hover {
+    text-decoration: underline;
+}
+
+
+footer {
+    background-color: rgba(183, 149, 116, 0.9);
+    color: rgb(14, 2, 2);
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav ul li a {
+        text-align: center;
+        border-top: 1px solid rgba(255,255,255,0.2);
+    }
+
+    main {
+        width: 95%;
+        padding: 20px;
+    }
+    table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+th {
+    background-color: #c04646;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #ecd2c0;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+form {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+@media (max-width: 768px) {
+    form {
+        width: 90%;
+        padding: 15px;
+    }
+}
+form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+input[type="submit"] {
+    margin-top: 20px;
+    background-color: #c15b5b;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input[type="submit"]:hover {
+    background-color: #d4ddde;
+}/* Snack Page Video */
+.video-container {
+    width: 100%;
+    max-width: 800px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 450px;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .video-container iframe {
+        height: 250px;
+    }
+}
+
+}
